@@ -1,0 +1,31 @@
+[gd_scene load_steps=2 format=3 uid="uid://buv5nqanp4qoy"]
+
+[ext_resource type="Texture2D" uid="uid://gl5m4nykej8d" path="res://Screenshot 2025-10-14 211821.png" id="1_h7pfk"]
+
+[node name="Node" type="Node"]
+
+[node name="Screenshot20251014211821" type="Sprite2D" parent="."]
+position = Vector2(575.99994, 324.25)
+scale = Vector2(0.67329043, 0.6744791)
+texture = ExtResource("1_h7pfk")
+
+[node name="Editor" type="Button" parent="."]
+offset_left = 513.0
+offset_top = 445.0
+offset_right = 568.0
+offset_bottom = 476.0
+text = "Editor"
+
+[node name="Translator" type="Button" parent="."]
+offset_left = 495.0
+offset_top = 499.0
+offset_right = 583.0
+offset_bottom = 530.0
+text = "Translator"
+
+[node name="Password book" type="Button" parent="."]
+offset_left = 479.0
+offset_top = 392.0
+offset_right = 605.0
+offset_bottom = 423.0
+text = "Password Book"

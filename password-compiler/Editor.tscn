@@ -1,0 +1,51 @@
+[gd_scene load_steps=5 format=3 uid="uid://dftqt35m7ccct"]
+
+[ext_resource type="Texture2D" uid="uid://bke7xmkrq18h1" path="res://Screenshot 2025-10-19 121606.png" id="1_vip5s"]
+[ext_resource type="Script" uid="uid://dqtvdljaksug7" path="res://text_edit.gd" id="2_agv3s"]
+[ext_resource type="Script" uid="uid://b5801gyniiup8" path="res://Password_book.gd" id="3_agv3s"]
+[ext_resource type="Script" uid="uid://d03qp43df1w60" path="res://Menu.gd" id="4_vip5s"]
+
+[node name="Node" type="Node"]
+
+[node name="Screenshot20251019121606" type="Sprite2D" parent="."]
+position = Vector2(576, 324)
+scale = Vector2(0.67368424, 0.6735967)
+texture = ExtResource("1_vip5s")
+
+[node name="Input" type="TextEdit" parent="."]
+offset_left = 261.0
+offset_top = 80.0
+offset_right = 1080.0
+offset_bottom = 301.0
+theme_override_font_sizes/font_size = 32
+script = ExtResource("2_agv3s")
+metadata/_edit_group_ = true
+
+[node name="Output" type="TextEdit" parent="."]
+offset_left = 259.0
+offset_top = 331.0
+offset_right = 1080.0
+offset_bottom = 548.0
+theme_override_font_sizes/font_size = 32
+
+[node name="Password Sheet" type="Button" parent="."]
+offset_left = 549.0
+offset_top = 575.0
+offset_right = 802.0
+offset_bottom = 628.0
+theme_override_font_sizes/font_size = 32
+text = "Password Book"
+script = ExtResource("3_agv3s")
+
+[node name="Menu" type="Button" parent="."]
+offset_left = 94.0
+offset_top = 567.0
+offset_right = 191.0
+offset_bottom = 620.0
+theme_override_font_sizes/font_size = 32
+text = "Menu"
+script = ExtResource("4_vip5s")
+
+[connection signal="text_changed" from="Input" to="Input" method="_on_text_changed"]
+[connection signal="pressed" from="Password Sheet" to="Password Sheet" method="_on_pressed"]
+[connection signal="pressed" from="Menu" to="Menu" method="_on_pressed"]

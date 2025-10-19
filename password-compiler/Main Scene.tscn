@@ -1,31 +1,61 @@
-[gd_scene load_steps=2 format=3 uid="uid://buv5nqanp4qoy"]
+[gd_scene load_steps=7 format=3 uid="uid://buv5nqanp4qoy"]
 
-[ext_resource type="Texture2D" uid="uid://gl5m4nykej8d" path="res://Screenshot 2025-10-14 211821.png" id="1_h7pfk"]
+[ext_resource type="Texture2D" uid="uid://63cvd637fo3d" path="res://Screenshot 2025-10-19 121831.png" id="1_qg7el"]
+[ext_resource type="Script" uid="uid://b5801gyniiup8" path="res://Password_book.gd" id="2_nxxrv"]
+[ext_resource type="Texture2D" uid="uid://dlp1fl7wqmkk4" path="res://t01312ac32ad0a4dfcd.jpg" id="2_qg7el"]
+[ext_resource type="Script" uid="uid://wsu667jyuyfn" path="res://Editor.gd" id="3_2uwcf"]
+[ext_resource type="Script" uid="uid://1upuv4ci0xit" path="res://translator.gd" id="4_ww3rf"]
+[ext_resource type="Script" uid="uid://d3v2enh7k6hgr" path="res://Exit.gd" id="6_h4phd"]
 
 [node name="Node" type="Node"]
 
-[node name="Screenshot20251014211821" type="Sprite2D" parent="."]
-position = Vector2(575.99994, 324.25)
-scale = Vector2(0.67329043, 0.6744791)
-texture = ExtResource("1_h7pfk")
+[node name="Screenshot20251019121831" type="Sprite2D" parent="."]
+position = Vector2(576, 323.99997)
+scale = Vector2(0.672112, 0.67219913)
+texture = ExtResource("1_qg7el")
 
-[node name="Editor" type="Button" parent="."]
-offset_left = 513.0
-offset_top = 445.0
-offset_right = 568.0
-offset_bottom = 476.0
-text = "Editor"
-
-[node name="Translator" type="Button" parent="."]
-offset_left = 495.0
-offset_top = 499.0
-offset_right = 583.0
-offset_bottom = 530.0
-text = "Translator"
+[node name="T01312Ac32Ad0a4Dfcd" type="Sprite2D" parent="."]
+position = Vector2(584, 340.25003)
+scale = Vector2(1, 0.9285714)
+texture = ExtResource("2_qg7el")
 
 [node name="Password book" type="Button" parent="."]
-offset_left = 479.0
-offset_top = 392.0
-offset_right = 605.0
-offset_bottom = 423.0
+offset_left = 457.0
+offset_top = 510.0
+offset_right = 701.0
+offset_bottom = 563.0
+theme_override_font_sizes/font_size = 32
 text = "Password Book"
+script = ExtResource("2_nxxrv")
+
+[node name="Editor" type="Button" parent="."]
+offset_left = 187.0
+offset_top = 330.0
+offset_right = 288.0
+offset_bottom = 383.0
+theme_override_font_sizes/font_size = 32
+text = "Editor"
+script = ExtResource("3_2uwcf")
+
+[node name="Translator" type="Button" parent="."]
+offset_left = 862.0
+offset_top = 330.0
+offset_right = 1030.0
+offset_bottom = 383.0
+theme_override_font_sizes/font_size = 32
+text = "Translator"
+script = ExtResource("4_ww3rf")
+
+[node name="Exit" type="Button" parent="."]
+offset_left = 998.0
+offset_top = 556.0
+offset_right = 1063.0
+offset_bottom = 609.0
+theme_override_font_sizes/font_size = 32
+text = "Exit"
+script = ExtResource("6_h4phd")
+
+[connection signal="pressed" from="Password book" to="Password book" method="_on_pressed"]
+[connection signal="pressed" from="Editor" to="Editor" method="_on_pressed"]
+[connection signal="pressed" from="Translator" to="Translator" method="_on_pressed"]
+[connection signal="pressed" from="Exit" to="Exit" method="_on_pressed"]
